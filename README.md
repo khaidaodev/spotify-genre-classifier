@@ -23,6 +23,9 @@ python3 02_visualize.py
 python3 03_train_model.py
 ```
 
+The packages in `requirements.txt` are pinned to the exact versions I ran this with, on Python
+3.14.7, so `pip3 install -r requirements.txt` gets the same ones.
+
 ## The model
 
 A Random Forest classifier (basically a big group of decision trees that each vote on the answer), trained on an 80/20 split, so the score below is on songs the model never saw while training.
