@@ -56,7 +56,10 @@ Tempo, speechiness, and danceability came out as the most important features for
 
 ## Testing and git
 
-I'll be honest, this one doesn't have a test suite, it's the smallest of my three projects and I leaned on cross-validation and just checking the numbers by hand instead of writing pytest tests for it. The commits still track real steps though, baseline model, then cross-validation as a sanity check, then the hyperparameter search. Testing's the first thing I'd add if I kept building this one out.
+`tests/` holds the tests, run them with `python3 -m pytest tests/`. They start with
+`spotify_data.py`, which loads the songs and holds the list of 12 audio features, so every script
+reads the data the same way. One test checks the real songs file: every column is there, no audio
+feature is missing, and there are 6 genres. The commits track real steps, one change at a time.
 
 ## Tools used
 
