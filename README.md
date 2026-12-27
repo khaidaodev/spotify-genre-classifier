@@ -48,6 +48,14 @@ Worst at pop, only 37% F1, mostly getting confused with R&B and latin. Honestly 
 
 Tempo, speechiness, and danceability came out as the most important features for the tuned model, before tuning it was danceability, energy, and speechiness. The ranking shifting a bit after tuning (`max_features="log2"` means each split only gets to consider a smaller random slice of features rather than most of them) was a good reminder that "feature importance" isn't some fixed property of the data, it's a property of the specific model you trained.
 
+## Later checks
+
+**Songs that appear more than once:** the songs come from playlists, and one song can be in several.
+check_duplicates.py finds 28,356 different songs in the 32,833 rows: 3,166 songs are in more than
+one row, and 1,687 of those have more than one genre. With the 80/20 split in 03_train_model.py,
+1,302 of the 6,567 test rows (19.8%) have a song that's also in the training rows, so they aren't
+really new songs to the model. The run took 1.008 seconds.
+
 ## What I'd try next
 
 - Use the finer-grained `playlist_subgenre` labels instead, harder problem
