@@ -56,6 +56,11 @@ one row, and 1,687 of those have more than one genre. With the 80/20 split in 03
 1,302 of the 6,567 test rows (19.8%) have a song that's also in the training rows, so they aren't
 really new songs to the model. The run took 1.008 seconds.
 
+**A split that keeps each song on one side:** grouped_split.py makes an 80/20 split where all of a
+song's rows go to the same side (26,266 training rows, 6,567 test rows), with the six genres in
+about the same proportions on both sides (the biggest difference is 0.0 points). None of the songs
+are on both sides. The run took 3.129 seconds.
+
 ## What I'd try next
 
 - Use the finer-grained `playlist_subgenre` labels instead, harder problem
